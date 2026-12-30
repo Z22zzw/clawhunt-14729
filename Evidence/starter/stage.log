@@ -1,0 +1,168 @@
+Log started at 12/30/2026 10:08:49 (2026-12-30T02:08:49Z)
+Resolved project argument <WORKSPACE>\14729\Starter\DawnSignalStarter\DawnSignalStarter.uproject to <WORKSPACE>\14729\Starter\DawnSignalStarter\DawnSignalStarter.uproject
+No config file at C:\ProgramData\Unreal Engine\UnrealBuildTool\BuildConfiguration.xml
+No config file at <LOCAL-PATH>
+No config file at <LOCAL-PATH>
+Configuration will be read from:
+  <LOCAL-PATH>
+Reading configuration file from cache (<WORKSPACE>\14729\Starter\DawnSignalStarter\Intermediate\Build\XmlConfigCache.bin): <LOCAL-PATH>
+Reading configuration file from cache (<WORKSPACE>\14729\Starter\DawnSignalStarter\Intermediate\Build\XmlConfigCache.bin): <WORKSPACE>\14729\Starter\DawnSignalStarter\Saved\UnrealBuildTool\BuildConfiguration.xml
+Reading configuration file from cache (<WORKSPACE>\14729\Starter\DawnSignalStarter\Intermediate\Build\XmlConfigCache.bin): <LOCAL-PATH>
+Log file: <WORKSPACE>\outputs\14729\starter-20261230-100849-628878\stage.log
+
+Setting temp directory to '<WORKSPACE>\tmp\tmp\UnrealBuildTool\e05002d3'
+    Registering build platform: UnrealBuildTool.AndroidPlatformFactory
+    Registering build platform: UnrealBuildTool.IOSPlatformFactory
+    Registering build platform: UnrealBuildTool.LinuxPlatformFactory
+    Registering build platform: UnrealBuildTool.MacPlatformFactory
+    Registering build platform: UnrealBuildTool.TVOSPlatformFactory
+    Registering build platform: UnrealBuildTool.WindowsPlatformFactory
+Found Windows 10 SDK root at <LOCAL-PATH>
+Found Windows 10 SDK root at <LOCAL-PATH>
+Found Windows 10 SDK version 10.0.22621.0 at <LOCAL-PATH>
+Found Universal CRT version 10.0.22621.0 at <LOCAL-PATH>
+Win64 Installed SDK(s): MinVersion_Sdk=10.0.22621.0, MaxVersion_Sdk=10.9.99999.0, CurrentVersion_Sdk=10.0.22621.0, Version_AutoSdk=10.0.26100.0, CurrentVersion_AutoSdk=
+        Registering build platform: Win64 - buildable: True
+Executing up to 1 actions based on MaxProcessorCount override
+    Registering build platform: UnrealBuildTool.VisionOSPlatformFactory
+    Registering build platform: UnrealBuildTool.WasmPlatformFactory
+Command line: <LOCAL-PATH><WORKSPACE>\14729\Starter\DawnSignalStarter\DawnSignalStarter.uproject -NoHotReloadFromIDE -NoEngineChanges -Log=<WORKSPACE>\outputs\14729\starter-20261230-100849-628878\stage.log -MaxParallelActions=1 -NoPCH -UBARootDir=<WORKSPACE>\tmp\UBA -UBAStoreCapacityGb=2 -NoUBA -NoXGE -NoFASTBuild -NoSNDBS
+UbaSessionServer - Disable remote execution (remote sessions will finish current processes)
+Old command line arguments:
+
+New command line arguments:
+-NoPCH -UBARootDir=<WORKSPACE>\tmp\UBA -UBAStoreCapacityGb=2
+Creating makefile for DawnSignalStarterEditor (command line arguments changed)
+Skipping <LOCAL-PATH>
+Skipping <LOCAL-PATH>
+Compiler: <LOCAL-PATH>
+Linker: <LOCAL-PATH>
+Library Manager: <LOCAL-PATH>
+Resource Compiler: <LOCAL-PATH>
+Resource Converter: <LOCAL-PATH>
+Using EngineIncludeOrderVersion.Unreal5_9 for target DawnSignalStarterEditor.Target.cs
+Building UnrealEditor - DawnSignalStarterEditor - Win64 - Development
+Warning: Plugin 'Fab' does not list plugin 'ToolsetRegistry' as a dependency, but module 'FabToolset' depends on module 'ToolsetRegistry'.
+VerseVMBytecodeGenerator.Generate, generating CPP headers in: '<LOCAL-PATH>
+	Writing out generated header file. Changed:False Path:'<LOCAL-PATH>
+	Writing out generated header file. Changed:False Path:'<LOCAL-PATH>
+	Writing out generated header file. Changed:False Path:'<LOCAL-PATH>
+	Writing out generated header file. Changed:False Path:'<LOCAL-PATH>
+Generated code is up to date.
+Found 5 shared PCH headers (listed in order of preference):
+	UnrealEd
+	Engine
+	Slate
+	CoreUObject
+	Core
+Updating <WORKSPACE>\14729\Starter\DawnSignalStarter\Intermediate\Build\Win64\x64\UnrealEditor\Development\DawnSignalStarter\DawnSignalStarter.Shared.rsp: contents have changed. Saving previous version to <WORKSPACE>\14729\Starter\DawnSignalStarter\Intermediate\Build\Win64\x64\UnrealEditor\Development\DawnSignalStarter\DawnSignalStarter.Shared.rsp.old.
+Updating <WORKSPACE>\14729\Starter\DawnSignalStarter\Intermediate\Build\Win64\x64\UnrealEditor\Development\DawnSignalStarter\Module.DawnSignalStarter.gen.cpp.obj.rsp: contents have changed. Saving previous version to <WORKSPACE>\14729\Starter\DawnSignalStarter\Intermediate\Build\Win64\x64\UnrealEditor\Development\DawnSignalStarter\Module.DawnSignalStarter.gen.cpp.obj.rsp.old.
+Updating <WORKSPACE>\14729\Starter\DawnSignalStarter\Intermediate\Build\Win64\x64\UnrealEditor\Development\DawnSignalStarter\DawnSignalStarter.cpp.obj.rsp: contents have changed. Saving previous version to <WORKSPACE>\14729\Starter\DawnSignalStarter\Intermediate\Build\Win64\x64\UnrealEditor\Development\DawnSignalStarter\DawnSignalStarter.cpp.obj.rsp.old.
+Updating <WORKSPACE>\14729\Starter\DawnSignalStarter\Intermediate\Build\Win64\x64\UnrealEditor\Development\DawnSignalStarter\PerModuleInline.gen.cpp.obj.rsp: contents have changed. Saving previous version to <WORKSPACE>\14729\Starter\DawnSignalStarter\Intermediate\Build\Win64\x64\UnrealEditor\Development\DawnSignalStarter\PerModuleInline.gen.cpp.obj.rsp.old.
+Updating <WORKSPACE>\14729\Starter\DawnSignalStarter\Intermediate\Build\Win64\x64\UnrealEditor\Development\DawnSignalStarter\UnrealEditor-DawnSignalStarter.lib.rsp: contents have changed. Saving previous version to <WORKSPACE>\14729\Starter\DawnSignalStarter\Intermediate\Build\Win64\x64\UnrealEditor\Development\DawnSignalStarter\UnrealEditor-DawnSignalStarter.lib.rsp.old.
+Updating <WORKSPACE>\14729\Starter\DawnSignalStarter\Intermediate\Build\Win64\x64\UnrealEditor\Development\DawnSignalStarter\UnrealEditor-DawnSignalStarter.dll.rsp: contents have changed. Saving previous version to <WORKSPACE>\14729\Starter\DawnSignalStarter\Intermediate\Build\Win64\x64\UnrealEditor\Development\DawnSignalStarter\UnrealEditor-DawnSignalStarter.dll.rsp.old.
+Building DawnSignalStarterEditor...
+===== Toolchain Information =====
+Using ISPC compiler (<LOCAL-PATH>
+  Intel(r) Implicit SPMD Program Compiler (Intel(r) ISPC), 1.24.0 (build commit  @ 20250404, LLVM 18.1.2) 
+Using Visual Studio 14.50.35741 toolchain (<LOCAL-PATH>
+===== End Toolchain Information =====
+Using Unreal Build Accelerator local executor to run 7 action(s)
+  CPU 8 physical cores, 16 logical cores
+  Memory 15.22 GB physical, 24.14 GB/48.04 GB committed
+  UBA Storage capacity 2 GB
+  UBA RootDir <WORKSPACE>\tmp\UBA
+Cache bucket 2611342960 used. Action: Compile [x64] DawnSignalStarter.cpp ()
+Cache bucket 416513229 used. Action: Compile [x64] Module.DawnSignalStarter.gen.cpp ()
+All processes queued
+[1/7] Compile [x64] DawnSignalStarter.cpp [NoUba]
+[2/7] Compile [x64] Module.DawnSignalStarter.gen.cpp [NoUba]
+[3/7] Compile [x64] PerModuleInline.gen.cpp [NoUba]
+[4/7] Link [x64] UnrealEditor-DawnSignalStarter.lib [NoUba]
+[5/7] Compile Resource [x64] Default.rc2 [NoUba]
+[6/7] Link [x64] UnrealEditor-DawnSignalStarter.dll [NoUba]
+[7/7] WriteMetadata DawnSignalStarterEditor.target [NoUba]
+
+Total time in Unreal Build Accelerator local executor: 15.38 seconds
+Output binary: <LOCAL-PATH>
+WriteFileIfChanged() wrote 0 changed files of 1 requested writes.
+
+Result: Succeeded
+
+Timeline:
+[  0.294] +26.745 UnrealBuildTool
+   0.294          [  0.296]  +0.275 Main
+   0.294             0.296          [  0.313]  +0.083 XmlConfig.ReadConfigFiles()
+   0.294             0.296          [  0.403]  +0.000 FileMetadataPrefetch.QueueEngineDirectory()
+   0.294             0.296          [  0.416]  +0.042 AddTelemetry
+   0.294             0.296          [  0.472]  +0.000 SingleInstanceMutex.Acquire()
+   0.294             0.296          [  0.473]  +0.098 RegisterPlatforms
+   0.294             0.296             0.473          [  0.473]  +0.098 UEBuildPlatform.RegisterPlatforms()
+   0.294          [  0.623]  +0.022 TargetDescriptor.ParseCommandLine()
+   0.294          [  0.682]  +1.183 RulesCompiler.CreateTargetRulesAssembly()
+   0.294             0.682          [  1.629]  +0.170 EngineRulesPlugins
+   0.294             0.682          [  1.805]  +0.035 EngineRulesFetchDirs
+   0.294             0.682          [  1.840]  +0.001 Finding engine modules
+   0.294             0.682          [  1.841]  +0.000 Finding engine modules
+   0.294             0.682          [  1.841]  +0.000 Finding engine modules
+   0.294             0.682          [  1.842]  +0.000 Finding engine modules
+   0.294             0.682          [  1.842]  +0.000 Finding engine modules
+   0.294             0.682          [  1.842]  +0.000 Finding engine modules
+   0.294             0.682          [  1.842]  +0.005 Finding plugin modules
+   0.294             0.682          [  1.848]  +0.010 EngineRulesAssembly
+   0.294             0.682          [  1.858]  +0.001 ProgramRulesAssembly
+   0.294             0.682             1.858          [  1.858]  +0.000 Finding program modules
+   0.294             0.682             1.858          [  1.858]  +0.000 Finding program targets
+   0.294             0.682             1.858          [  1.858]  +0.000 Finding program modules
+   0.294             0.682             1.858          [  1.858]  +0.000 Finding program targets
+   0.294             0.682             1.858          [  1.858]  +0.000 Finding program modules
+   0.294             0.682             1.858          [  1.858]  +0.000 Finding program targets
+   0.294             0.682             1.858          [  1.858]  +0.000 Finding program modules
+   0.294             0.682             1.858          [  1.858]  +0.000 Finding program targets
+   0.294             0.682             1.858          [  1.858]  +0.000 Finding program modules
+   0.294             0.682             1.858          [  1.858]  +0.000 Finding program targets
+   0.294             0.682             1.858          [  1.858]  +0.000 Finding program modules
+   0.294             0.682             1.858          [  1.858]  +0.000 Finding program targets
+   0.294             0.682          [  1.860]  +0.005 ProjectRulesAssembly
+   0.294          [  1.168]  +0.000 Checking dependent timestamps
+   0.294          [  1.169]  +0.134 Loading makefile
+   0.294          [  1.304]  +0.000 Checking makefile validity
+   0.294          [  1.866]  +0.188 RulesAssembly.CreateTargetRules()
+   0.294          [  2.144]  +9.252 DawnSignalStarterEditor Win64 Development
+   0.294             2.144          [  2.940]  +0.008 UEBuildTarget.PreBuildSetup().ValidatePlugins
+   0.294             2.144          [  2.949]  +0.049 UEBuildTarget.PreBuildSetup().ValidateModules
+   0.294             2.144          [  3.215]  +6.715 UHTExecution.SetupUObjectModules()
+   0.294             2.144          [ 10.298]  +0.017 UHTManifest
+   0.294             2.144          [ 10.317]  +0.012 UHTExecution.UpdateTimestamps()
+   0.294             2.144          [ 10.408]  +0.161 UEBuildBinary.Build()
+   0.294             2.144          [ 10.569]  +0.000 CacheInlineGenCppData
+   0.294             2.144          [ 11.355]  +0.000 WaitOnWrites
+   0.294             2.144          [ 11.397]  +0.070 SavingMakefile
+   0.294          [  2.720]  +0.002 CppDependencyCache
+   0.294          [  2.720]  +0.002 CppDependencyCache
+   0.294          [ 11.398]  +0.001 UHTWait
+   0.294          [ 11.421]  +0.000 CppDependencyCache
+   0.294          [ 11.421]  +0.130 Preparing ActionGraph
+   0.294            11.421          [ 11.421]  +0.002 ActionGraph.CheckForConflicts
+   0.294            11.421          [ 11.424]  +0.005 ActionGraph.CheckPathLengths
+   0.294            11.421          [ 11.435]  +0.005 LinkActions
+   0.294            11.421            11.435          [ 11.441]  +0.000 DetectActionGraphCycles
+   0.294            11.421          [ 11.442]  +0.000 GatherPrerequisiteActions
+   0.294            11.421          [ 11.443]  +0.000 Reading action history
+   0.294            11.421          [ 11.445]  +0.000 CppDependencyCacheWait
+   0.294            11.421          [ 11.447]  +0.022 GatherOutdatedActions
+   0.294            11.421            11.447          [ 11.447]  +0.021 Cache individual outdated actions
+   0.294            11.421            11.447          [ 11.468]  +0.000 Cache outdated actions based on recursive prerequisites
+   0.294            11.421          [ 11.472]  +0.007 LinkActions
+   0.294            11.421            11.472          [ 11.472]  +0.000 DetectActionGraphCycles
+   0.294            11.421          [ 11.481]  +0.000 DeleteOutdatedProducedItems
+   0.294            11.421          [ 11.482]  +0.004 SaveActionHistory
+   0.294            11.421          [ 11.488]  +0.063 CreateDirectoriesForProducedItems
+   0.294          [ 11.560] +15.389 ActionGraph.ExecuteActions()
+   0.294            11.560          [ 11.565]  +0.174 GarbageCollect
+   0.294          [ 26.950]  +0.000 Deploying targets
+   0.294          [ 26.952]  +0.000 DisconnectCache
+   0.294          [ 26.955]  +0.000 SaveCasTable
+   0.294          [ 26.959]  +0.076 Saving caches
+   0.294          [ 27.036]  +0.000 FileMetadataPrefetch.Stop()
+   0.294          [ 27.036]  +0.002 TelemetryService.FlushEvents

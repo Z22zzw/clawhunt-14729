@@ -1,0 +1,48 @@
+{
+  "gate": {
+    "sample": {
+      "time": "2026-12-30T10:25:54+08:00",
+      "MiB": 5502,
+      "C": 6460,
+      "D": 35490,
+      "heavy": []
+    },
+    "preflight": "Preflight-20261230-102553-988.json",
+    "blocked": []
+  },
+  "package": "package-20261230-101752-515523",
+  "sha": "265b87f3310d8e9a5a115d814638852f43b65274c80ab0d34341529a52586f6d",
+  "args": [
+    "<WORKSPACE>\\outputs\\14729\\package-20261230-101752-515523\\Archive\\Windows\\DawnSignal\\Binaries\\Win64\\DawnSignal.exe",
+    "-unattended",
+    "-RenderOffscreen",
+    "-NoSplash",
+    "-NoP4",
+    "-NoSound",
+    "-windowed",
+    "-ResX=1920",
+    "-ResY=1080",
+    "-UseFixedTimeStep",
+    "-fps=60",
+    "-seconds=9",
+    "-Exec=<WORKSPACE>/outputs/14729/play-20261230-102554-454732/Binaries/0.txt",
+    "-UserDir=<WORKSPACE>\\outputs\\14729\\play-20261230-102554-454732\\User",
+    "-AbsLog=<WORKSPACE>\\outputs\\14729\\play-20261230-102554-454732\\Player.log"
+  ],
+  "frameIntents": {
+    "34": "01-title",
+    "65": "02-left",
+    "82": "03-whiff",
+    "108": "04-paused",
+    "133": "05-resumed",
+    "160": "06-move",
+    "200": "07-hit",
+    "220": "08-block",
+    "233": "09-burst",
+    "284": "10-round",
+    "360": "11-late",
+    "412": "12-result",
+    "458": "13-restarted"
+  },
+  "method": "Packaged Windows Development EXE with UE Enhanced Input key commands and UE Shot. Offscreen RHI. Programmed inputs, not a manual play or performance benchmark."
+}

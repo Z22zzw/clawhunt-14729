@@ -1,0 +1,424 @@
+{
+  "Reference/DawnSignal/Config/DefaultEngine.ini": {
+    "sha256": "eb46dba173f5cbd498d01c0450cabb2522cadf66afdaf1c1d6d9b56f75977cb4",
+    "original_sha256": "eb46dba173f5cbd498d01c0450cabb2522cadf66afdaf1c1d6d9b56f75977cb4",
+    "bytes": 225,
+    "redacted_copy": false
+  },
+  "Reference/DawnSignal/Config/DefaultGame.ini": {
+    "sha256": "2c488e43c9f42a4b7a33e48de9167e9c51de2439859b8884630290ef86296d15",
+    "original_sha256": "2c488e43c9f42a4b7a33e48de9167e9c51de2439859b8884630290ef86296d15",
+    "bytes": 163,
+    "redacted_copy": false
+  },
+  "Reference/DawnSignal/Config/DefaultInput.ini": {
+    "sha256": "61e3fb622f7ba0121c8036ac599acc7122bb3987a97b02b25ad13c56d5ce8e3a",
+    "original_sha256": "61e3fb622f7ba0121c8036ac599acc7122bb3987a97b02b25ad13c56d5ce8e3a",
+    "bytes": 9574,
+    "redacted_copy": false
+  },
+  "Reference/DawnSignal/Content/README.md": {
+    "sha256": "71016e61ef2744dbe8dd52f66975f60652681995c1cee535ecbbb70b7930a517",
+    "original_sha256": "71016e61ef2744dbe8dd52f66975f60652681995c1cee535ecbbb70b7930a517",
+    "bytes": 71,
+    "redacted_copy": false
+  },
+  "Reference/DawnSignal/Source/DawnSignal.Target.cs": {
+    "sha256": "e19c70cbb62810d5e9113f6f313027b4c974bd60e54236e047229eeb50949684",
+    "original_sha256": "e19c70cbb62810d5e9113f6f313027b4c974bd60e54236e047229eeb50949684",
+    "bytes": 321,
+    "redacted_copy": false
+  },
+  "Reference/DawnSignal/Source/DawnSignalEditor.Target.cs": {
+    "sha256": "89abb4e152b8026bb10ca6d5650365dd0a84059422fbc885190cd06671aa472a",
+    "original_sha256": "89abb4e152b8026bb10ca6d5650365dd0a84059422fbc885190cd06671aa472a",
+    "bytes": 335,
+    "redacted_copy": false
+  },
+  "Reference/DawnSignal/Source/DawnSignal/DawnSignal.Build.cs": {
+    "sha256": "472a0497486e1b89af44b07a37b405137c6727e2dffa5f393a4c22283e109194",
+    "original_sha256": "472a0497486e1b89af44b07a37b405137c6727e2dffa5f393a4c22283e109194",
+    "bytes": 289,
+    "redacted_copy": false
+  },
+  "Reference/DawnSignal/Source/DawnSignal/DawnSignal.cpp": {
+    "sha256": "d9b3d69d8ac0c5cbd15c7c18907d084e11652d3ec69120fd28469c7160f4c2f1",
+    "original_sha256": "d9b3d69d8ac0c5cbd15c7c18907d084e11652d3ec69120fd28469c7160f4c2f1",
+    "bytes": 2222,
+    "redacted_copy": false
+  },
+  "Reference/DawnSignal/Source/DawnSignal/DawnSignal.h": {
+    "sha256": "9244ab339a5f5853c0c4f691cd74e9a00d42401d72e267356a1555806dc106ea",
+    "original_sha256": "9244ab339a5f5853c0c4f691cd74e9a00d42401d72e267356a1555806dc106ea",
+    "bytes": 597,
+    "redacted_copy": false
+  },
+  "Reference/DawnSignal/Source/DawnSignal/DawnSignalRulesReplay.cpp": {
+    "sha256": "07eff25897f913e60aa5e19ad40a9bf35c00e70f655d093742ced94f682266d4",
+    "original_sha256": "07eff25897f913e60aa5e19ad40a9bf35c00e70f655d093742ced94f682266d4",
+    "bytes": 2044,
+    "redacted_copy": false
+  },
+  "Reference/DawnSignal/Source/DawnSignal/Game.h": {
+    "sha256": "b0123f0b6684302751e8070ed50c76136e98eb3e4aef5a29b917640580c03f23",
+    "original_sha256": "b0123f0b6684302751e8070ed50c76136e98eb3e4aef5a29b917640580c03f23",
+    "bytes": 1943,
+    "redacted_copy": false
+  },
+  "Reference/DawnSignal/Source/DawnSignal/Look.inl": {
+    "sha256": "441a7793b9f5000214c23e29d85bbc8a226dde5c11312ac40891b8be798541b8",
+    "original_sha256": "441a7793b9f5000214c23e29d85bbc8a226dde5c11312ac40891b8be798541b8",
+    "bytes": 7210,
+    "redacted_copy": false
+  },
+  "Reference/DawnSignal/Source/DawnSignal/Stage.h": {
+    "sha256": "ff0d82b1bea843e3b3ace50b77ecaee9e0e4f20466c899675cfee1d4cb24b077",
+    "original_sha256": "ff0d82b1bea843e3b3ace50b77ecaee9e0e4f20466c899675cfee1d4cb24b077",
+    "bytes": 3105,
+    "redacted_copy": false
+  },
+  "Reference/DawnSignal/Source/DawnSignal/Visual.h": {
+    "sha256": "db7ee7312bb62d09a046f158552a17dd4883188913b2ef6deffdede1cc414a65",
+    "original_sha256": "db7ee7312bb62d09a046f158552a17dd4883188913b2ef6deffdede1cc414a65",
+    "bytes": 2049,
+    "redacted_copy": false
+  },
+  "Reference/DawnSignal/DawnSignal.uproject": {
+    "sha256": "5be14fd7806c70d73169ecdf1aceda1cdfcd04beb7a2236d3db72a74496a940a",
+    "original_sha256": "5be14fd7806c70d73169ecdf1aceda1cdfcd04beb7a2236d3db72a74496a940a",
+    "bytes": 203,
+    "redacted_copy": false
+  },
+  "Starter/DawnSignalStarter/Config/DefaultEngine.ini": {
+    "sha256": "83907a95a2a34eab25a8f1dbe55a8bd280df84b727dc1e4513949650c6af9946",
+    "original_sha256": "83907a95a2a34eab25a8f1dbe55a8bd280df84b727dc1e4513949650c6af9946",
+    "bytes": 239,
+    "redacted_copy": false
+  },
+  "Starter/DawnSignalStarter/Config/DefaultGame.ini": {
+    "sha256": "a090f28ee2b97e3d90a094c819e9d2596370a50cf2130a076a368c87926dfc21",
+    "original_sha256": "a090f28ee2b97e3d90a094c819e9d2596370a50cf2130a076a368c87926dfc21",
+    "bytes": 170,
+    "redacted_copy": false
+  },
+  "Starter/DawnSignalStarter/Content/README.md": {
+    "sha256": "71016e61ef2744dbe8dd52f66975f60652681995c1cee535ecbbb70b7930a517",
+    "original_sha256": "71016e61ef2744dbe8dd52f66975f60652681995c1cee535ecbbb70b7930a517",
+    "bytes": 71,
+    "redacted_copy": false
+  },
+  "Starter/DawnSignalStarter/Source/DawnSignalStarter.Target.cs": {
+    "sha256": "d3d0d21356c91df67c7703420484f36e760500122731ee70be97a2d7f24f8b1c",
+    "original_sha256": "d3d0d21356c91df67c7703420484f36e760500122731ee70be97a2d7f24f8b1c",
+    "bytes": 342,
+    "redacted_copy": false
+  },
+  "Starter/DawnSignalStarter/Source/DawnSignalStarterEditor.Target.cs": {
+    "sha256": "aea47ca5f38d62e8392234fe761e3948a6faf4e8644f9d1f2c17815f4a8d93cf",
+    "original_sha256": "aea47ca5f38d62e8392234fe761e3948a6faf4e8644f9d1f2c17815f4a8d93cf",
+    "bytes": 356,
+    "redacted_copy": false
+  },
+  "Starter/DawnSignalStarter/Source/DawnSignalStarter/DawnSignalStarter.Build.cs": {
+    "sha256": "8cfbcbeb08fbb9338147d0e1b9cd96b1702e8e6fc9a340f3516ae70b231d434f",
+    "original_sha256": "8cfbcbeb08fbb9338147d0e1b9cd96b1702e8e6fc9a340f3516ae70b231d434f",
+    "bytes": 303,
+    "redacted_copy": false
+  },
+  "Starter/DawnSignalStarter/Source/DawnSignalStarter/DawnSignalStarter.cpp": {
+    "sha256": "28a36c78b53364d2c2cffd534f700b6e2c8feab4b878b55747b0b116712280ab",
+    "original_sha256": "28a36c78b53364d2c2cffd534f700b6e2c8feab4b878b55747b0b116712280ab",
+    "bytes": 2292,
+    "redacted_copy": false
+  },
+  "Starter/DawnSignalStarter/Source/DawnSignalStarter/DawnSignalStarter.h": {
+    "sha256": "57f05e50bf7e8c2580e3ccf02cbd9d6722f1315712608941fe0a1f21d8b81b8d",
+    "original_sha256": "57f05e50bf7e8c2580e3ccf02cbd9d6722f1315712608941fe0a1f21d8b81b8d",
+    "bytes": 646,
+    "redacted_copy": false
+  },
+  "Starter/DawnSignalStarter/Source/DawnSignalStarter/Game.h": {
+    "sha256": "68cfd9a1d2de53b2da8847af4e00f1d22cc58fbd09a34c32d4fbeef5df7027c9",
+    "original_sha256": "68cfd9a1d2de53b2da8847af4e00f1d22cc58fbd09a34c32d4fbeef5df7027c9",
+    "bytes": 801,
+    "redacted_copy": false
+  },
+  "Starter/DawnSignalStarter/Source/DawnSignalStarter/Stage.h": {
+    "sha256": "ff0d82b1bea843e3b3ace50b77ecaee9e0e4f20466c899675cfee1d4cb24b077",
+    "original_sha256": "ff0d82b1bea843e3b3ace50b77ecaee9e0e4f20466c899675cfee1d4cb24b077",
+    "bytes": 3105,
+    "redacted_copy": false
+  },
+  "Starter/DawnSignalStarter/DawnSignalStarter.uproject": {
+    "sha256": "412dac189b5d190d30b077f742c578e4cc9536f9354cd236cbb9443989e874fa",
+    "original_sha256": "412dac189b5d190d30b077f742c578e4cc9536f9354cd236cbb9443989e874fa",
+    "bytes": 210,
+    "redacted_copy": false
+  },
+  "Verify/Arcade.cpp": {
+    "sha256": "4e9bb3b7342262c039b5ba371fdaa15d072b8345269884743d6fc89ec53c1ed9",
+    "original_sha256": "f96910124d0ba4005f264b280b30f57b1e6324451df1f295509efb03be208725",
+    "bytes": 4970,
+    "redacted_copy": true
+  },
+  "Verify/check.cpp": {
+    "sha256": "2ba2dab0c9ba852a9fd90eb6ce1bde2f2a7e45cca0117f480ea7ae748153b4d6",
+    "original_sha256": "01b30731753dbc3c2bc628548d892d79416f0e4c6f8f2bd8ca4a72034d79b7b1",
+    "bytes": 1406,
+    "redacted_copy": true
+  },
+  "Verify/Engine.ps1": {
+    "sha256": "c9f08d1a5699e1285b264a8295ab632e292f7551681ad9cea2c496f9282967e4",
+    "original_sha256": "c9a456417d0faea4f46113cb6e0495ebc2b6fda96dd11fb6a1fc8241763b920e",
+    "bytes": 900,
+    "redacted_copy": true
+  },
+  "Verify/run.ps1": {
+    "sha256": "000bed86f435e4d221f8ad1af756d81a13cd5f2cc65224fc3c793804ac0af2b2",
+    "original_sha256": "1a13f5e3c58b254dff6075e576b3d155ce3443b8015ab4b74920989c4b2457f8",
+    "bytes": 1002,
+    "redacted_copy": true
+  },
+  "Original.md": {
+    "sha256": "901efd1ae0792ce990a36e86dc259f437b399a6822a8d909002f31c94159ea09",
+    "original_sha256": "09c614f985ba241d24734ae802e5101dcf0fab8e8a02fe70152bb7d0bf12a4d0",
+    "bytes": 1730,
+    "redacted_copy": true
+  },
+  "Rights.md": {
+    "sha256": "c2fbfb2ddd812034bd8ab69dfdcaa8e6d910ae89f20e4c94f80b4ae12ca0655f",
+    "original_sha256": "b16a312605e872abacd76b2197fab1d9b9fbbaeb71af63c5907ad6858b1c3793",
+    "bytes": 769,
+    "redacted_copy": true
+  },
+  "Evidence/NativeIndex.json": {
+    "sha256": "c2b35475f5662f06cc074c94f7502d3bd0ded28f3c3458acaaeb6ff27f023572",
+    "original_sha256": "beb59ee24e46ab4d06baac9c2775b71fa6fe8fcc61ae353d6e837455c7442497",
+    "bytes": 3090,
+    "redacted_copy": true
+  },
+  "Evidence/Frames/01-title.png": {
+    "sha256": "11ae32e662bc00b535d8adfe3e840065ea9f1c2d4da051176813a6f57c6500d9",
+    "original_sha256": "11ae32e662bc00b535d8adfe3e840065ea9f1c2d4da051176813a6f57c6500d9",
+    "bytes": 183826,
+    "redacted_copy": false
+  },
+  "Evidence/Frames/02-left.png": {
+    "sha256": "525695b9b48e2bb4e80fb736db21b970e48834d7b2cbb548520b4fc739957208",
+    "original_sha256": "525695b9b48e2bb4e80fb736db21b970e48834d7b2cbb548520b4fc739957208",
+    "bytes": 144652,
+    "redacted_copy": false
+  },
+  "Evidence/Frames/03-whiff.png": {
+    "sha256": "f9b8de279307c0bfd2ddbffdf0f3b65d7d061f219ba0072b42b081dbc2c74240",
+    "original_sha256": "f9b8de279307c0bfd2ddbffdf0f3b65d7d061f219ba0072b42b081dbc2c74240",
+    "bytes": 145225,
+    "redacted_copy": false
+  },
+  "Evidence/Frames/04-paused.png": {
+    "sha256": "d65cd38b5081c4f499bdd86b7d454a676f94c3d6c96a40e284860e9acb801afb",
+    "original_sha256": "d65cd38b5081c4f499bdd86b7d454a676f94c3d6c96a40e284860e9acb801afb",
+    "bytes": 170554,
+    "redacted_copy": false
+  },
+  "Evidence/Frames/05-resumed.png": {
+    "sha256": "abca6b0f3affc9c4bd489f7fbddf7270f49bfce5d699946e1eeb67e2945363db",
+    "original_sha256": "abca6b0f3affc9c4bd489f7fbddf7270f49bfce5d699946e1eeb67e2945363db",
+    "bytes": 144141,
+    "redacted_copy": false
+  },
+  "Evidence/Frames/06-move.png": {
+    "sha256": "24fe0b9b04a78339ffdca49cd477d5a8307742187ce8fc78576f9fa6b8868479",
+    "original_sha256": "24fe0b9b04a78339ffdca49cd477d5a8307742187ce8fc78576f9fa6b8868479",
+    "bytes": 145761,
+    "redacted_copy": false
+  },
+  "Evidence/Frames/07-hit.png": {
+    "sha256": "c9c224e4893ef82f9f2397aef5f7f93eead9e635cb7056ddcadad440737ab9b7",
+    "original_sha256": "c9c224e4893ef82f9f2397aef5f7f93eead9e635cb7056ddcadad440737ab9b7",
+    "bytes": 157710,
+    "redacted_copy": false
+  },
+  "Evidence/Frames/08-block.png": {
+    "sha256": "ef8ece4402c615d4edf66c8ad9f2baaab4fa1f5c4eb89c3486fce8f6e32c2c58",
+    "original_sha256": "ef8ece4402c615d4edf66c8ad9f2baaab4fa1f5c4eb89c3486fce8f6e32c2c58",
+    "bytes": 155203,
+    "redacted_copy": false
+  },
+  "Evidence/Frames/09-burst.png": {
+    "sha256": "0e9f4a9382c36155b36106badcd746edfde950b93f662270f9f11c7ab2f409c5",
+    "original_sha256": "0e9f4a9382c36155b36106badcd746edfde950b93f662270f9f11c7ab2f409c5",
+    "bytes": 158532,
+    "redacted_copy": false
+  },
+  "Evidence/Frames/10-round.png": {
+    "sha256": "b908b12cb0bac9edb9415a5d964dc88f1cf10f70755fd36ed668dd472503d915",
+    "original_sha256": "b908b12cb0bac9edb9415a5d964dc88f1cf10f70755fd36ed668dd472503d915",
+    "bytes": 153495,
+    "redacted_copy": false
+  },
+  "Evidence/Frames/11-late.png": {
+    "sha256": "c17f8c6bfd97d6a46806605af9b6d76421d6aae4a4ed2d3ab81dfe0dfde5ad2e",
+    "original_sha256": "c17f8c6bfd97d6a46806605af9b6d76421d6aae4a4ed2d3ab81dfe0dfde5ad2e",
+    "bytes": 152307,
+    "redacted_copy": false
+  },
+  "Evidence/Frames/12-result.png": {
+    "sha256": "f6b1f3cb97e62d98b2916f9d5f4d263030ff87325d664a38c88c537eaca8d6b5",
+    "original_sha256": "f6b1f3cb97e62d98b2916f9d5f4d263030ff87325d664a38c88c537eaca8d6b5",
+    "bytes": 189455,
+    "redacted_copy": false
+  },
+  "Evidence/Frames/13-restarted.png": {
+    "sha256": "de030454a947e227951887d2b9c405aed3c1b54e8917b3f375b2464939936565",
+    "original_sha256": "de030454a947e227951887d2b9c405aed3c1b54e8917b3f375b2464939936565",
+    "bytes": 145690,
+    "redacted_copy": false
+  },
+  "Evidence/Play/capture.json": {
+    "sha256": "4d7c1fc492d611e7068bf6b770f77bb9e89d1ef3aede77972459f300177f1aa4",
+    "original_sha256": "999906b5460e4b34038e85c77709969f06947cc16cbeb5828309c72e5d39dc56",
+    "bytes": 5129,
+    "redacted_copy": true
+  },
+  "Evidence/Play/exit.json": {
+    "sha256": "c435dd0f143974aed34c8ff64b3eaf8d2f86c4ad9b4fd72c8eebfc43564fb20a",
+    "original_sha256": "c59b7c329dd7c3449781edd105d701ffc5683e01862b7278ba7347786c1b8289",
+    "bytes": 62,
+    "redacted_copy": true
+  },
+  "Evidence/Play/plan.json": {
+    "sha256": "0756f31cc85264c7284b75586a38d6f6b95c138b354dcde796e0e3e7eb4fb702",
+    "original_sha256": "35cebd667e06f7b32f1e06db00a3e51e35c501ebf58bc09b4c300118b7d8b12e",
+    "bytes": 1537,
+    "redacted_copy": true
+  },
+  "Evidence/Play/Player.log": {
+    "sha256": "d73e5d08303de2b222d75ff6099a05120aab73548b253bd1c914be0aaab2b179",
+    "original_sha256": "fc96f73274eb01f2bbb8f167a4388faae7199cd0f2805f31a1e758414947a5e8",
+    "bytes": 98547,
+    "redacted_copy": true
+  },
+  "Evidence/sdk/verified.json": {
+    "sha256": "4e21e27d8422d4b8b4312c626789e7e6e064626bff71af04d93297c9399bb102",
+    "original_sha256": "27f57a840c6bf4914ee2f6b49ebf8d3d232e664837233f27a29a0de407a6c86a",
+    "bytes": 171,
+    "redacted_copy": true
+  },
+  "Evidence/sdk/exit.json": {
+    "sha256": "15566cd054eb1123c4935426200f481f6814165979d2211e50e6a042fe9f8dd3",
+    "original_sha256": "409ac4cee9b1217ce7a3109020e05b303adaf4b297d7c7b119b744d43754ca49",
+    "bytes": 62,
+    "redacted_copy": true
+  },
+  "Evidence/sdk/stage.log": {
+    "sha256": "69e9d76514fd61b3d9d4064db59d9ccf06f02730d3cb8dccd38cb0be6e4d1dbb",
+    "original_sha256": "a2ed6a31b51054d5096f8338595bd9adca0245d074ce3b02963dec62ee0107fe",
+    "bytes": 3235,
+    "redacted_copy": true
+  },
+  "Evidence/starter/verified.json": {
+    "sha256": "1479e3ee3980541a26eb2101e4954fd4455c6e7d29a1e8d73c4661744280ad10",
+    "original_sha256": "eb2576a09965780e8e42bb9146e8354dad28a192f729b37d81d12fb4eaaa3368",
+    "bytes": 175,
+    "redacted_copy": true
+  },
+  "Evidence/starter/exit.json": {
+    "sha256": "b79ebbd3b6826a1a3befd1284a92d8e0aa711a462fc47fcfa9c7d2d8eb764baa",
+    "original_sha256": "3f5796a0f03cc282fbb21c3f6a4544b9eedd704ed607c4266b3f2c79a9633fa5",
+    "bytes": 62,
+    "redacted_copy": true
+  },
+  "Evidence/starter/stage.log": {
+    "sha256": "dbe68889a9822f519e48f7f5225fceb1c8bb322ffeb4e071fef8b25ebce5b6db",
+    "original_sha256": "b37195e524c1a90242e26f82d65b9a84bceae342ee86fac11e327e1dd9d742ae",
+    "bytes": 13389,
+    "redacted_copy": true
+  },
+  "Evidence/reference/verified.json": {
+    "sha256": "a8a981c6704e7e2be07a1884a5cf4d7b963222f3f69467fb9399d89639607323",
+    "original_sha256": "5b31ff9938b1e35b33e6aa2dc9781278ac89abd919688f55076262fc0d49bf61",
+    "bytes": 177,
+    "redacted_copy": true
+  },
+  "Evidence/reference/exit.json": {
+    "sha256": "a5cfc79323285ab1aaeeda92c7579c7156fe2270dcfaa2e715f8cbd6f489b6c6",
+    "original_sha256": "a2a424f97eb17a936017c03fe78e48b936a9fd5652deee92d9abb6c3dd07f283",
+    "bytes": 62,
+    "redacted_copy": true
+  },
+  "Evidence/reference/stage.log": {
+    "sha256": "c1fe555b75834ab1417048a4f81c5883d9794d257fcd859f1cef82fada61aa33",
+    "original_sha256": "98f3027df27dfa53cb7339c405f4a154f00b7c872768ad33cb58e4d280915c85",
+    "bytes": 11712,
+    "redacted_copy": true
+  },
+  "Evidence/tests/verified.json": {
+    "sha256": "0abf20d8cca2e4aacb93c7ed5204e46c24ea93de9e05ae118019751c54506894",
+    "original_sha256": "1e753d28b4fb1ec8c920f5d2500e6fdb98f5b9318f716ff2b22d19a0ea540ce3",
+    "bytes": 173,
+    "redacted_copy": true
+  },
+  "Evidence/tests/exit.json": {
+    "sha256": "acd83ad90ba31de7df70f3a114a6b5e07e5e2126e6bfd73e0bd81a5a9b6273bc",
+    "original_sha256": "315b92574bc14272771b6a04506d6306c32711c0908c50f13994937cad79cb18",
+    "bytes": 62,
+    "redacted_copy": true
+  },
+  "Evidence/tests/stage.log": {
+    "sha256": "3260acfc1b1a925c8849b7c123a2e844581cf7bdffe766f75f3f574c0a5ec65c",
+    "original_sha256": "754205e1bf32e52c8b8bb1f6ccb3368838559c1e32efef94bdd509e591cf0311",
+    "bytes": 260928,
+    "redacted_copy": true
+  },
+  "Evidence/tests/Report/index.json": {
+    "sha256": "506826b5ca94994d9150764c80072f493a1d88e41a854b266504704420ced0da",
+    "original_sha256": "abc281d91e65f896a8de77dbeaf8d50190d32b57a95a5aded152aa44a4036495",
+    "bytes": 1122,
+    "redacted_copy": true
+  },
+  "Evidence/package/verified.json": {
+    "sha256": "64bca7576932e76d0a6f5281197ee121b6b64a955e49c4609237f092930bf2f3",
+    "original_sha256": "099e878c982df3f6f8a2c6b2e07ada5c6a756aa31389c8066e1cc1b9b3fcb035",
+    "bytes": 662,
+    "redacted_copy": true
+  },
+  "Evidence/package/exit.json": {
+    "sha256": "018b4ee1d24c030b5fc157b7bcdafdc3e43122ace69a27e6a24304a6d2c3105e",
+    "original_sha256": "0c25ad45a60bf543b70bc9e748e5de1837248cdd01b24e070e0422e6d887e3d6",
+    "bytes": 62,
+    "redacted_copy": true
+  },
+  "Evidence/package/uebp_LogFolder/Log.txt": {
+    "sha256": "a47a9e30018332d8e0d7e8899913a6a1095668245176aeb9aed94b8f5b0fef97",
+    "original_sha256": "525d48441242552bb2f11aab948a97acf149185ac13888b56956cf4a6650e0cf",
+    "bytes": 165810,
+    "redacted_copy": true
+  },
+  "Historical/README-original.md": {
+    "sha256": "e4fa6fa0cf3f93765a53e27eb98a4fec69f79d14260915620ab559c652f1d9ce",
+    "original_sha256": "8d725a10db80e0395e8bfd7e4379d927fcf4a234ee3b0141cd3023112dafc137",
+    "bytes": 2045,
+    "redacted_copy": true
+  },
+  "README.md": {
+    "sha256": "82ff496105b8c62cfd4f49065adbf262cb2147f81a4b086d21413c905922dd2c",
+    "bytes": 754,
+    "authored_for_release": true
+  },
+  "DELIVERY.md": {
+    "sha256": "3f6680de6867786a574e48cc7b9c195d247518325dbe580d521980c08fed72bc",
+    "bytes": 2374,
+    "authored_for_release": true
+  },
+  "Verify/RebuildNative.ps1": {
+    "sha256": "2d68c9c1aedd6909aaf810b01c94beb78c72e0548f52c8a48a3fa89884242b5f",
+    "bytes": 1799,
+    "authored_for_release": true
+  },
+  ".gitignore": {
+    "sha256": "c46d2c2304d4e0f7bc73b2a5ba427b48bb86f8a7d0e21dc0c19d5f9ca051fe5d",
+    "bytes": 127,
+    "authored_for_release": true
+  }
+}

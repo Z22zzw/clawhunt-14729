@@ -1,0 +1,95 @@
+{
+  "source": [
+    "Reference/DawnSignal/DawnSignal.uproject",
+    "Starter/DawnSignalStarter/DawnSignalStarter.uproject"
+  ],
+  "sdk": {
+    "folder": "outputs/14729/sdk-20261230-100305-902280",
+    "receipt": "27f57a840c6bf4914ee2f6b49ebf8d3d232e664837233f27a29a0de407a6c86a",
+    "exit": {
+      "exitCode": 0,
+      "lowestMiB": 3237,
+      "stop": ""
+    }
+  },
+  "starter": {
+    "folder": "outputs/14729/starter-20261230-100849-628878",
+    "receipt": "eb2576a09965780e8e42bb9146e8354dad28a192f729b37d81d12fb4eaaa3368",
+    "exit": {
+      "exitCode": 0,
+      "lowestMiB": 2915,
+      "stop": ""
+    }
+  },
+  "reference": {
+    "folder": "outputs/14729/reference-20261230-100938-012590",
+    "receipt": "5b31ff9938b1e35b33e6aa2dc9781278ac89abd919688f55076262fc0d49bf61",
+    "exit": {
+      "exitCode": 0,
+      "lowestMiB": 2239,
+      "stop": ""
+    }
+  },
+  "tests": {
+    "folder": "outputs/14729/tests-20261230-101025-716265",
+    "receipt": "1e753d28b4fb1ec8c920f5d2500e6fdb98f5b9318f716ff2b22d19a0ea540ce3",
+    "exit": {
+      "exitCode": 0,
+      "lowestMiB": 1140,
+      "stop": ""
+    },
+    "cases": [
+      {
+        "fullTestPath": "Arcade.DawnSignal.RulesReplay",
+        "state": "Success",
+        "errors": 0,
+        "warnings": 0
+      }
+    ],
+    "reportSHA256": "abc281d91e65f896a8de77dbeaf8d50190d32b57a95a5aded152aa44a4036495"
+  },
+  "package": {
+    "folder": "outputs/14729/package-20261230-101752-515523",
+    "receipt": "099e878c982df3f6f8a2c6b2e07ada5c6a756aa31389c8066e1cc1b9b3fcb035",
+    "exit": {
+      "exitCode": 0,
+      "lowestMiB": 2921,
+      "stop": ""
+    },
+    "files": {
+      "Archive\\Windows\\DawnSignal\\Binaries\\Win64\\DawnSignal.exe": {
+        "bytes": 367301632,
+        "sha256": "265b87f3310d8e9a5a115d814638852f43b65274c80ab0d34341529a52586f6d"
+      },
+      "Archive\\Windows\\DawnSignal\\Content\\Paks\\DawnSignal-Windows.pak": {
+        "bytes": 11040397,
+        "sha256": "9f8311892c0e0018cc70960340a0635985a3bd84cb2fc155f9b42b787839c43f"
+      },
+      "uebp_LogFolder\\Log.txt": {
+        "bytes": 201372,
+        "sha256": "525d48441242552bb2f11aab948a97acf149185ac13888b56956cf4a6650e0cf"
+      }
+    },
+    "packageEntry": [
+      "outputs/14729/package-20261230-101752-515523/Archive/Windows/DawnSignal.exe"
+    ],
+    "bytes": 980239654
+  },
+  "packagedRuns": [
+    {
+      "folder": "outputs/14729/play-20261230-102554-454732",
+      "exit": {
+        "exitCode": 0,
+        "lowestMiB": 3966,
+        "stop": ""
+      },
+      "render": "UE D3D12 offscreen 1920x1080",
+      "input": "UE Exec + Defer with fixed 60 Hz steps, no OS key input",
+      "frames": 13,
+      "uniquePixelHashes": 13,
+      "receiptSHA": "999906b5460e4b34038e85c77709969f06947cc16cbeb5828309c72e5d39dc56",
+      "logSHA": "fc96f73274eb01f2bbb8f167a4388faae7199cd0f2805f31a1e758414947a5e8"
+    }
+  ],
+  "reviewRecord": "outputs/14729/Review.md"
+}

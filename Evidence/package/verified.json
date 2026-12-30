@@ -1,0 +1,19 @@
+{
+  "time": "2026-12-30T10:19:12+08:00",
+  "order": "14729",
+  "playtested": false,
+  "files": {
+    "Archive\\Windows\\DawnSignal\\Binaries\\Win64\\DawnSignal.exe": {
+      "bytes": 367301632,
+      "sha256": "265b87f3310d8e9a5a115d814638852f43b65274c80ab0d34341529a52586f6d"
+    },
+    "Archive\\Windows\\DawnSignal\\Content\\Paks\\DawnSignal-Windows.pak": {
+      "bytes": 11040397,
+      "sha256": "9f8311892c0e0018cc70960340a0635985a3bd84cb2fc155f9b42b787839c43f"
+    },
+    "uebp_LogFolder\\Log.txt": {
+      "bytes": 201372,
+      "sha256": "525d48441242552bb2f11aab948a97acf149185ac13888b56956cf4a6650e0cf"
+    }
+  }
+}
